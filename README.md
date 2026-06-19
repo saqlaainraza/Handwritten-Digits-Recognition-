@@ -1,0 +1,1 @@
+This project implements a Convolutional Neural Network (CNN) for handwritten digit recognition using the MNIST dataset. The model is trained to classify grayscale images of digits (0–9) and evaluated using standard classification metrics. The project demonstrates image preprocessing, deep learning model development, evaluation, and prediction using TensorFlow/Keras.
